@@ -1,4 +1,4 @@
-﻿{
+{
   "name": "ecommerce-backend",
   "version": "1.0.0",
   "main": "dist/main.js",
@@ -33,5 +33,22 @@
     "@types/passport-jwt": "^4.0.1",
     "typescript": "^5.7.3"
   },
-  "scripts": { "build": "tsc", "start": "node dist/main.js" }
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/main.js"
+  },
+  "description": "",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NAAAWAAAF/ecommerce-backend.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "types": "./dist/main.d.ts",
+  "bugs": {
+    "url": "https://github.com/NAAAWAAAF/ecommerce-backend/issues"
+  },
+  "homepage": "https://github.com/NAAAWAAAF/ecommerce-backend#readme"
 }
